@@ -19,16 +19,22 @@ Para atualizar, feche o Planner e instale a versão nova por cima. Seu personage
 ## Começar
 
 1. Abra seu personagem no [poe.ninja](https://poe.ninja/poe2/builds) e copie o **código de importação para o Path of Building**. Seu perfil do PoE precisa estar público.
-2. No Planner, clique em **Importar personagem** e cole o código.
+2. No Planner, clique em **Importar personagem** e em **Importar o que copiei**.
 3. No jogo, use a **janela sem borda** (Windowed Fullscreen).
 
 | Tecla | O que faz |
 |---|---|
 | **Ctrl C** no item e depois **F8** | Compara o item com o que você usa, por cima do jogo. Waystone também: mostra o que é perigoso para você |
-| **F7** com o baú ou o inventário aberto | Mostra o preço de moedas, essências, runas e outros itens de troca |
-| **F9** | Fecha |
+| **F7** com o baú ou o inventário aberto | Mostra o preço de moedas, essências, runas e outros itens de troca. Aperte de novo para fechar |
+| **F9** | Fecha o cartão ou os preços |
 
-Dá para trocar as teclas em **Atalhos**.
+Dá para trocar as três teclas em **Atalhos**.
+
+Joga com mais de um personagem? Clique no nome, no alto da tela, para escolher ou adicionar outro. Cada um guarda os próprios itens e objetivos.
+
+Trocou de peça ou subiu de nível? O app não enxerga o jogo: clique em **Atualizar personagem** e importe de novo. Guardando o link da sua página do poe.ninja, ela abre com um clique.
+
+O app também pode avisar quando você sobe de nível ou mexe nas passivas. Esse aviso começa desligado: ligue na primeira pergunta ou em **Atalhos**.
 
 ## O que mais ele faz
 
@@ -39,9 +45,9 @@ Dá para trocar as teclas em **Atalhos**.
 
 ## Bom saber
 
-- O app só lê o item que você copia, e a tela uma vez a cada aperto da tecla. Ele não mexe no jogo, não lê a memória dele e não joga por você.
+- O app só lê o item que você copia, a tela uma vez a cada aperto da tecla e, se você ligar o aviso de nível, as linhas de nível, de passivas e de entrada do registro do jogo. O chat ele ignora. Ele não mexe no jogo, não lê a memória dele e não joga por você.
 - Nada seu é enviado. O app só usa a internet para baixar os preços, da API pública do Currency Exchange.
-- Os preços são das últimas trocas e podem variar, principalmente em itens pouco trocados. Itens raros e únicos não têm preço.
+- Os preços são das últimas trocas, se atualizam sozinhos a cada hora com o Planner aberto e podem variar, principalmente em itens pouco trocados. Itens raros e únicos não têm preço.
 - O dano é o da ficha do personagem, fora de combate.
 - É uma versão inicial: pode ter erros.
 
