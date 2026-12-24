@@ -39,6 +39,8 @@ O app também pode avisar quando você sobe de nível ou mexe nas passivas. Esse
 ## O que mais ele faz
 
 - **O que mais ajuda:** quais modificadores dariam mais dano, vida ou resistência em cada peça.
+- **Gemas:** testa trocar suporte, skill, nível e qualidade, e lista os suportes que mais aumentam o dano.
+- **Passivas:** mostra onde o próximo ponto rende mais, quais rendem menos e as opções da ascendência.
 - **Criar item:** monta um item com os limites do jogo e mostra o resultado no seu personagem.
 - **Objetivo:** guarda o item que você quer e compara com o que cair.
 - **Guia:** lê os guias que você baixou no Build Planner do jogo e mostra o que falta e o que mudou.
@@ -48,7 +50,8 @@ O app também pode avisar quando você sobe de nível ou mexe nas passivas. Esse
 - O app só lê o item que você copia, a tela uma vez a cada aperto da tecla e, se você ligar o aviso de nível, as linhas de nível, de passivas e de entrada do registro do jogo. O chat ele ignora. Ele não mexe no jogo, não lê a memória dele e não joga por você.
 - Nada seu é enviado. O app só usa a internet para baixar os preços, da API pública do Currency Exchange.
 - Os preços são das últimas trocas, se atualizam sozinhos a cada hora com o Planner aberto e podem variar, principalmente em itens pouco trocados. Itens raros e únicos não têm preço.
-- O dano é o da ficha do personagem, fora de combate.
+- O dano é o da ficha do personagem, fora de combate. Em Gemas e Passivas, o número em destaque é uma estimativa contra o boss final.
+- As contas são do Path of Building 2. Depois de uma atualização do jogo, o que mudou só entra na conta quando ele se atualiza e sai uma versão nova daqui. A 0.11.2 ainda não tem as mudanças da 1.0.1 do jogo.
 - É uma versão inicial: pode ter erros.
 
 ## Avisos
