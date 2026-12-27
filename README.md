@@ -14,7 +14,9 @@ Planner de build para **Path of Exile 2**, em português, que abre por cima do j
 
 Se o antivírus bloquear o app, não desligue o antivírus: deixe bloqueado e avise quem te passou o link.
 
-Para atualizar, feche o Planner e instale a versão nova por cima. Seu personagem e suas anotações continuam lá.
+**Você só baixa uma vez.** Quando sair versão nova, o Planner avisa ao abrir: clique em **Atualizar o app** e ele baixa, instala e abre de novo sozinho. Seu personagem e suas anotações continuam lá.
+
+Se a sua versão é a 0.11.2 ou mais antiga, baixe o instalador mais esta vez, feche o Planner e instale por cima. Dali em diante é só pelo app.
 
 ## Começar
 
@@ -25,10 +27,11 @@ Para atualizar, feche o Planner e instale a versão nova por cima. Seu personage
 | Tecla | O que faz |
 |---|---|
 | **Ctrl C** no item e depois **F8** | Compara o item com o que você usa, por cima do jogo. Waystone também: mostra o que é perigoso para você |
+| **Ctrl C** no item e depois **F6** | Preço do item: você marca o que importa, e a busca abre preenchida no trade oficial, no seu navegador. Moedas mostram o preço na hora |
 | **F7** com o baú ou o inventário aberto | Mostra o preço de moedas, essências, runas e outros itens de troca. Aperte de novo para fechar |
-| **F9** | Fecha o cartão ou os preços |
+| **F9** | Fecha o cartão, os preços ou a busca |
 
-Dá para trocar as três teclas em **Atalhos**.
+Os cartões abrem ao lado do item. Dá para arrastar e fixar em outro lugar, e trocar as quatro teclas em **Atalhos**.
 
 Joga com mais de um personagem? Clique no nome, no alto da tela, para escolher ou adicionar outro. Cada um guarda os próprios itens e objetivos.
 
@@ -43,15 +46,17 @@ O app também pode avisar quando você sobe de nível ou mexe nas passivas. Esse
 - **Passivas:** mostra onde o próximo ponto rende mais, quais rendem menos e as opções da ascendência.
 - **Criar item:** monta um item com os limites do jogo e mostra o resultado no seu personagem.
 - **Objetivo:** guarda o item que você quer e compara com o que cair.
+- **Farms:** estratégias de mapa com atlas, tablets, waystones e passo a passo. Dá para mudar tudo e criar a sua, e o cartão da waystone diz se ela serve para a farm em uso.
 - **Guia:** lê os guias que você baixou no Build Planner do jogo e mostra o que falta e o que mudou.
 
 ## Bom saber
 
 - O app só lê o item que você copia, a tela uma vez a cada aperto da tecla e, se você ligar o aviso de nível, as linhas de nível, de passivas e de entrada do registro do jogo. O chat ele ignora. Ele não mexe no jogo, não lê a memória dele e não joga por você.
-- Nada seu é enviado. O app só usa a internet para baixar os preços, da API pública do Currency Exchange.
-- Os preços são das últimas trocas, se atualizam sozinhos a cada hora com o Planner aberto e podem variar, principalmente em itens pouco trocados. Itens raros e únicos não têm preço.
+- Nada seu é enviado. O app só usa a internet para baixar os preços, da API pública do Currency Exchange, e para ver nesta página se há versão nova. Ele não consulta o site de trade: só abre a busca no seu navegador.
+- Os preços são das últimas trocas, se atualizam sozinhos a cada hora com o Planner aberto e podem variar, principalmente em itens pouco trocados. Para itens raros e únicos, use a busca no trade.
 - O dano é o da ficha do personagem, fora de combate. Em Gemas e Passivas, o número em destaque é uma estimativa contra o boss final.
-- As contas são do Path of Building 2. Depois de uma atualização do jogo, o que mudou só entra na conta quando ele se atualiza e sai uma versão nova daqui. A 0.11.2 ainda não tem as mudanças da 1.0.1 do jogo.
+- As contas são do Path of Building 2. Depois de uma atualização do jogo, o que mudou só entra na conta quando ele se atualiza e sai uma versão nova daqui. Hoje estão na 0.28.1, com as mudanças da 1.0.1 do jogo.
+- Cada atualização é assinada, e o app recusa um arquivo que não veio de quem faz o Planner.
 - É uma versão inicial: pode ter erros.
 
 ## Avisos
