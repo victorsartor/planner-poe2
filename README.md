@@ -27,7 +27,7 @@ Se a sua versão é a 0.11.2 ou mais antiga, baixe o instalador mais esta vez, f
 | Tecla | O que faz |
 |---|---|
 | **Ctrl C** no item e depois **F8** | Compara o item com o que você usa, por cima do jogo. Waystone também: mostra o que é perigoso para você |
-| **Ctrl C** no item e depois **F6** | Preço do item: você marca o que importa, e a busca abre preenchida no trade oficial, no seu navegador. Moedas mostram o preço na hora |
+| Mouse no item e **F6** | Preço do item: o cartão mostra na hora os 10 mais baratos do trade. Você marca o que importa e busca de novo, ou abre a busca no trade oficial. Leia **Lista do trade no cartão**, abaixo |
 | **F7** com o baú ou o inventário aberto | Mostra o preço de moedas, essências, runas e outros itens de troca. Aperte de novo para fechar |
 | **F9** | Fecha o cartão, os preços ou a busca |
 
@@ -51,8 +51,9 @@ O app também pode avisar quando você sobe de nível ou mexe nas passivas. Esse
 
 ## Bom saber
 
-- O app só lê o item que você copia, a tela uma vez a cada aperto da tecla e, se você ligar o aviso de nível, as linhas de nível, de passivas e de entrada do registro do jogo. O chat ele ignora. Ele não mexe no jogo, não lê a memória dele e não joga por você.
-- Nada seu é enviado. O app só usa a internet para baixar os preços, da API pública do Currency Exchange, e para ver nesta página se há versão nova. Ele não consulta o site de trade: só abre a busca no seu navegador.
+- O app só lê o item que você copia ou que está embaixo do mouse quando você aperta **F6**, a tela uma vez a cada aperto da tecla e, se você ligar o aviso de nível, as linhas de nível, de passivas e de entrada do registro do jogo. O chat ele ignora. A única coisa que ele manda ao jogo é um Ctrl C, quando você aperta **F6**. Ele não muda o jogo, não lê a memória dele e não joga por você.
+- O app usa a internet para baixar os preços, da API pública do Currency Exchange, e para ver nesta página se há versão nova. Com a lista do trade ligada, também deixa a página do trade aberta e escondida, e só a consulta quando você aperta a tecla do preço ou **Buscar de novo**.
+- **Lista do trade no cartão** já vem ligada: cada aperto da tecla do preço faz uma consulta ao trade. **A GGG não libera essa consulta para apps: o risco é da conta de quem usa.** Para desligar, abra **Atalhos** no Planner e desmarque **Mostrar a lista do trade no cartão**: a tecla passa a abrir a busca no seu navegador. O login, se o site pedir, é na página oficial, e o Planner não lê a sua senha.
 - Os preços são das últimas trocas, se atualizam sozinhos a cada hora com o Planner aberto e podem variar, principalmente em itens pouco trocados. Para itens raros e únicos, use a busca no trade.
 - O dano é o da ficha do personagem, fora de combate. Em Gemas e Passivas, o número em destaque é uma estimativa contra o boss final.
 - As contas são do Path of Building 2. Depois de uma atualização do jogo, o que mudou só entra na conta quando ele se atualiza e sai uma versão nova daqui. Hoje estão na 0.28.1, com as mudanças da 1.0.1 do jogo.
