@@ -29,7 +29,7 @@ Se a sua versão é a 0.11.2 ou mais antiga, baixe o instalador mais esta vez, f
 | **Ctrl C** no item e depois **F8** | Compara o item com o que você usa, por cima do jogo. Waystone também: mostra o que é perigoso para você |
 | Mouse no item e **F6** | Preço do item: o cartão mostra na hora os 10 mais baratos do trade. Você marca o que importa e busca de novo, ou abre a busca no trade oficial. Leia **Lista do trade no cartão**, abaixo |
 | **F7** com o baú ou o inventário aberto | Mostra o preço de moedas, essências, runas e outros itens de troca. Aperte de novo para fechar |
-| **F9** | Fecha o cartão, os preços ou a busca |
+| **Esc** ou **F9** | Fecha o cartão, os preços ou a busca. O Esc só é do Planner enquanto um deles está aberto por cima do jogo |
 
 Os cartões abrem ao lado do item. Dá para arrastar e fixar em outro lugar, e trocar as quatro teclas em **Atalhos**.
 
@@ -47,7 +47,7 @@ O app também pode avisar quando você sobe de nível ou mexe nas passivas. Esse
 - **Criar item:** monta um item com os limites do jogo e mostra o resultado no seu personagem.
 - **Objetivo:** guarda o item que você quer e compara com o que cair.
 - **Farms:** estratégias de mapa com atlas, tablets, waystones e passo a passo. Dá para mudar tudo e criar a sua, e o cartão da waystone diz se ela serve para a farm em uso.
-- **Guia:** lê os guias que você baixou no Build Planner do jogo e mostra o que falta e o que mudou.
+- **Guia:** lê os guias que você baixou no Build Planner do jogo e mostra o que falta e o que mudou. Suas dicas de Como jogar ficam junto do guia, mesmo quando ele muda de nome.
 
 ## Bom saber
 
